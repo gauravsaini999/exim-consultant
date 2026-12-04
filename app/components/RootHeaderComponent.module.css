@@ -1,0 +1,10 @@
+.h-center-pills {
+    align-items: center;
+}
+
+.reduce-pill-padding {
+    padding: 0.25rem 0.65rem;
+    font-size: 1.25rem;
+    border-bottom: 2px solid transparent;
+    border-radius: 0px !important;
+}
