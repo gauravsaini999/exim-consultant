@@ -52,11 +52,18 @@ export default function DashboardShell({ children }) {
 
                 <nav className="p-3 space-y-1 flex-1">
                     <Link
+                        href="/"
+                        className={`block px-3 py-2 rounded ${pathname === "/" ? "bg-slate-800 text-white" : "hover:bg-slate-800"
+                            }`}
+                    >
+                        {desktopCollapsed && !mobileOpen ? "🏠" : mobileOpen ? "🏠 Home" : "Home"}
+                    </Link>
+                    <Link
                         href="/services"
                         className={`block px-3 py-2 rounded ${pathname === "/services" ? "bg-slate-800 text-white" : "hover:bg-slate-800"
                             }`}
                     >
-                        {desktopCollapsed ? "🏠" : "Services"}
+                        {desktopCollapsed && !mobileOpen ? "✈" : mobileOpen ? "✈ Services" : "Services"}
                     </Link>
                 </nav>
             </aside>
