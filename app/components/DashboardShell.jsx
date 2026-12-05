@@ -38,7 +38,7 @@ export default function DashboardShell({ children }) {
             >
                 <div className="h-14 px-4 flex items-center justify-between border-b border-slate-800">
                     <span className="font-semibold truncate">
-                        {desktopCollapsed ? "G C" : "Gaurav Consultants"}
+                        {desktopCollapsed ? "I C" : "Impex Consultants"}
                     </span>
                     <button
                         type="button"
