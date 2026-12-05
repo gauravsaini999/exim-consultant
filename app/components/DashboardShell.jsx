@@ -52,18 +52,11 @@ export default function DashboardShell({ children }) {
 
                 <nav className="p-3 space-y-1 flex-1">
                     <Link
-                        href="/"
-                        className={`block px-3 py-2 rounded ${pathname === "/" ? "bg-slate-800 text-white" : "hover:bg-slate-800"
-                            }`}
-                    >
-                        {desktopCollapsed ? "🏠" : "Home"}
-                    </Link>
-                    <Link
                         href="/services"
                         className={`block px-3 py-2 rounded ${pathname === "/services" ? "bg-slate-800 text-white" : "hover:bg-slate-800"
                             }`}
                     >
-                        {desktopCollapsed ? "👥" : "Users"}
+                        {desktopCollapsed ? "🏠" : "Services"}
                     </Link>
                 </nav>
             </aside>
@@ -91,7 +84,7 @@ export default function DashboardShell({ children }) {
                         {desktopCollapsed ? "☰" : "☰"}
                     </button>
 
-                    <h1 className="text-base font-medium truncate">Workspace</h1>
+                    <h1 className="text-base font-medium truncate">DGFT Licenses / Incentives for Importers / Exporters</h1>
                 </header>
 
                 <main className="p-4 lg:p-6 flex-1">{children}</main>

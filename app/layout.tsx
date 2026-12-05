@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import BootstrapClient from './components/BootstrapClient';
-import RootHeaderComponent from './components/RootHeaderComponent';
 import DashboardShell from "@/app/components/DashboardShell";
 
 const geistSans = Geist({
@@ -29,7 +28,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <BootstrapClient />
-        {/* <RootHeaderComponent /> */}
         <DashboardShell>
           {children}
         </DashboardShell>
