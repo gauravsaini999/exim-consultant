@@ -65,6 +65,13 @@ export default function DashboardShell({ children }) {
                     >
                         {desktopCollapsed && !mobileOpen ? "✈" : mobileOpen ? "✈ Services" : "Services"}
                     </Link>
+                    <Link
+                        href="/contactus"
+                        className={`block px-3 py-2 rounded ${pathname === "/contactus" ? "bg-slate-800 text-white" : "hover:bg-slate-800"
+                            }`}
+                    >
+                        {desktopCollapsed && !mobileOpen ? "👥" : mobileOpen ? "👥 Contact Us" : "Contact Us"}
+                    </Link>
                 </nav>
             </aside>
 

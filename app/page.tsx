@@ -134,7 +134,7 @@ export default function HomePage() {
                 From Advance Authorisation, DFIA, and EPCG to RoDTEP scrips and EODC closure—we handle your end-to-end DGFT and Customs compliance so you can focus on global trade.
               </p>
               <div className="d-flex flex-wrap gap-2">
-                <Link href="/contact" className="btn btn-primary btn-lg">
+                <Link href="/contactus" className="btn btn-primary btn-lg">
                   Book a Consultation
                 </Link>
                 <Link href="/services" className="btn btn-outline-secondary btn-lg">
@@ -238,7 +238,7 @@ export default function HomePage() {
           <p className="mb-4">
             Speak with our EXIM consultants to check your eligibility and get a clear fee quote.
           </p>
-          <Link href="/contact" className="btn btn-light btn-lg fw-semibold">
+          <Link href="/contactus" className="btn btn-light btn-lg fw-semibold">
             Get Started Today
           </Link>
         </div>
