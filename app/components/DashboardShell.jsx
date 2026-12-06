@@ -101,7 +101,8 @@ export default function DashboardShell({ children }) {
                     <h1 className="text-base font-medium truncate">DGFT Licenses / Incentives for Importers / Exporters</h1>
                 </header>
 
-                <main className="p-4 lg:p-6 flex-1">{children}</main>
+                <main className="d-block d-md-none mx-auto lg:p-6 flex-1" style={{ width: '98vw' }}>{children}</main>
+                <main className="d-none d-md-block p-4 lg:p-6 flex-1">{children}</main>
             </div>
         </div>
     );

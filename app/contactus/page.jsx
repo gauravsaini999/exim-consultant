@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function ContactPage() {
     return (
-        <main className="container py-5" style={{ maxWidth: '720px' }}>
+        <main className="container">
             <ContactForm />
         </main>
     );

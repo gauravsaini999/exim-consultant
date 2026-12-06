@@ -95,7 +95,7 @@ export default function ContactPage() {
     };
 
     return (
-        <main className="container py-5" style={{ maxWidth: '720px' }}>
+        <main className="container py-5 contact-box" style={{ maxWidth: '720px' }}>
             <div className="card shadow-sm">
                 <div className="card-header bg-primary text-white text-center py-3">
                     <h1 className="h4 mb-0">Contact Our DGFT Consultancy</h1>

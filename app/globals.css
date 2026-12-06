@@ -44,3 +44,10 @@ details[open]::details-content {
   block-size: auto;
   opacity: 1;
 }
+
+@media(max-width: 767px) {
+  .contact-box {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
